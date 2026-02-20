@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables (contains API keys!)
+.env
+
+# Logs
+*.log
+logs/
+
+# SpiderFoot (vendored — too large for git)
+spiderfoot/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Next.js frontend build
+frontend/.next/
+frontend/node_modules/
+
+# Data output
+data/
+
+# Debug/test scripts
+test_sf_client.py
+test_sf_client2.py
+test_api.sh
+
+# Misc
+.gemini/
